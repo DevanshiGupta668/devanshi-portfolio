@@ -60,8 +60,19 @@ themeBtn.addEventListener("click", () => {
   }
 });
 const hamburger = document.getElementById("hamburger");
-const navMenu = document.querySelector("nav ul");
+const navLinks = document.getElementById("nav-links");
 
 hamburger.addEventListener("click", () => {
-  navMenu.classList.toggle("show");
+
+    navLinks.classList.toggle("active");
+
+});
+document.querySelectorAll("#nav-links a").forEach(link=>{
+
+link.addEventListener("click",()=>{
+
+navLinks.classList.remove("active");
+
+});
+
 });
